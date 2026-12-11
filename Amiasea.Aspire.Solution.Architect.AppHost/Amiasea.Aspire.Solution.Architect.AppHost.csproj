@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>621dfba1-2a36-431f-aedc-261daa563e16</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="17.0.1" />
+    <PackageReference Include="Aspire.Hosting.Dotnet" Version="17.0.1" />
+    <PackageReference Include="WolverineFx" Version="6.67.1" />
+    <PackageReference Include="WolverineFx.RuntimeCompilation" Version="6.67.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\aspire-workflows\Amiasea.Aspire.Workflows\Amiasea.Aspire.Workflows.csproj" />
+  </ItemGroup>
+
+</Project>
