@@ -1,13 +1,5 @@
-using Wolverine;
-using Amiasea.Aspire.Workflows;
+using Amiasea.Aspire.Workflow;
 
 var builder = DistributedApplication.CreateBuilder(args);
-
-builder.Services.AddWolverine(ExtensionDiscovery.ManualOnly, opts =>
-{
-    opts.UseRuntimeCompilation();
-    opts.Include(new AspireWorkflowsWolverineExtension(builder));
-});
-
-
+builder.AddAmiaseaWorkflows();
 builder.Build().Run();

@@ -6,17 +6,32 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <UserSecretsId>621dfba1-2a36-431f-aedc-261daa563e16</UserSecretsId>
+
+    <IsPackable>true</IsPackable>
+    <PackageId>Amiasea.Aspire.Solution.Architect.AppHost</PackageId>
+    <Title>Amiasea Aspire Solution Architect AppHost</Title>
+    <Description>Amiasea Aspire Solution Architect AppHost</Description>
+    <Authors>Amiasea</Authors>
+    <Company>Amiasea</Company>
+    <Product>Amiasea Aspire Solution Architect AppHost</Product>
+    <Copyright>Copyright © Amiasea</Copyright>
+    <PackageTags>amiasea;aspire;architect;apphost</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/amiasea/aspire-solution-architect</RepositoryUrl>
   </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="Aspire.Hosting.AppHost" Version="17.0.1" />
     <PackageReference Include="Aspire.Hosting.Dotnet" Version="17.0.1" />
-    <PackageReference Include="WolverineFx" Version="6.67.1" />
-    <PackageReference Include="WolverineFx.RuntimeCompilation" Version="6.67.1" />
   </ItemGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\..\aspire-workflows\Amiasea.Aspire.Workflows\Amiasea.Aspire.Workflows.csproj" />
+  <ItemGroup Condition="'$(Configuration)' == 'Debug'">
+    <ProjectReference Include="..\..\aspire-workflow\src\Amiasea.Aspire.Workflow\Amiasea.Aspire.Workflow.csproj" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(Configuration)' == 'Release'">
+    <PackageReference Include="Amiasea.Aspire.Workflow" Version='1.0.2' />
   </ItemGroup>
 
 </Project>
