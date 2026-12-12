@@ -73,7 +73,8 @@ jobs:
             --region "${{ vars.AWS_REGION }}"
 
       - name: Restore
-        run: dotnet restore src/Amiasea.Aspire.Solution.Architect.AppHost/Amiasea.Aspire.Solution.Architect.AppHost.csproj \
+        run: |
+          dotnet restore src/Amiasea.Aspire.Solution.Architect.AppHost/Amiasea.Aspire.Solution.Architect.AppHost.csproj \
             -p:Configuration=Release
 
       - name: Build
