@@ -30,7 +30,7 @@
   </ItemGroup>
 
   <ItemGroup Condition="'$(Configuration)' == 'Release'">
-    <PackageReference Include="Amiasea.Aspire.Workflow" Version='1.0.4' />
+    <PackageReference Include="Amiasea.Aspire.Workflow" Version='1.0.5' />
   </ItemGroup>
 
 </Project>
