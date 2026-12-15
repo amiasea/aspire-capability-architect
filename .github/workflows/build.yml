@@ -118,12 +118,12 @@ jobs:
 
       - name: Restore
         run: |
-          dotnet restore src/Amiasea.Aspire.Solution.Architect.AppHost/Amiasea.Aspire.Solution.Architect.AppHost.csproj \
+          dotnet restore src/Amiasea.Aspire.Capability.Architect.AppHost/Amiasea.Aspire.Capability.Architect.AppHost.csproj \
             -p:Configuration=Release
 
       - name: Build
         run: |
-          dotnet build src/Amiasea.Aspire.Solution.Architect.AppHost/Amiasea.Aspire.Solution.Architect.AppHost.csproj \
+          dotnet build src/Amiasea.Aspire.Capability.Architect.AppHost/Amiasea.Aspire.Capability.Architect.AppHost.csproj \
             --configuration Release \
             --no-restore
 
@@ -137,12 +137,12 @@ jobs:
             dotnet test "$proj" --configuration Release
           done
 
-      - name: Pack Amiasea.Aspire.Solution.Architect.Apphost
+      - name: Pack Amiasea.Aspire.Capability.Architect.Apphost
         run: |
           set -euo pipefail
 
           dotnet pack \
-            src/Amiasea.Aspire.Solution.Architect.AppHost/Amiasea.Aspire.Solution.Architect.AppHost.csproj \
+            src/Amiasea.Aspire.Capability.Architect.AppHost/Amiasea.Aspire.Capability.Architect.AppHost.csproj \
             --configuration Release \
             --no-restore \
             --output artifacts \

@@ -1,6 +1,6 @@
 {
   "$schema": "https://aspire.dev/reference/cli/configuration/schema.json",
   "appHost": {
-    "path": "Amiasea.Aspire.Solution.Architect.AppHost.csproj"
+    "path": "Amiasea.Aspire.Capability.Architect.AppHost.csproj"
   }
 }

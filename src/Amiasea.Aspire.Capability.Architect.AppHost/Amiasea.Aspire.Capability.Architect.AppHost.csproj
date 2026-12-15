@@ -8,7 +8,7 @@
     <UserSecretsId>621dfba1-2a36-431f-aedc-261daa563e16</UserSecretsId>
 
     <IsPackable>true</IsPackable>
-    <PackageId>Amiasea.Aspire.Solution.Architect.AppHost</PackageId>
+    <PackageId>Amiasea.Aspire.Capability.Architect.AppHost</PackageId>
     <Title>Amiasea Aspire Solution Architect AppHost</Title>
     <Description>Amiasea Aspire Solution Architect AppHost</Description>
     <Authors>Amiasea</Authors>
