@@ -25,12 +25,8 @@
     <PackageReference Include="Aspire.Hosting.AppHost" Version="17.0.1" />
   </ItemGroup>
 
-  <ItemGroup Condition="'$(Configuration)' == 'Debug'">
-    <ProjectReference Include="..\..\..\aspire-workflow\src\Amiasea.Aspire.Workflow\Amiasea.Aspire.Workflow.csproj" />
-  </ItemGroup>
-
-  <ItemGroup Condition="'$(Configuration)' == 'Release'">
-    <PackageReference Include="Amiasea.Aspire.Workflow" Version='1.0.7' />
+  <ItemGroup>
+    <PackageReference Include="Amiasea.Aspire.Workflow" Version='1.0.8' />
   </ItemGroup>
 
 </Project>
