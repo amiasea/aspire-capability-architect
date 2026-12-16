@@ -1,4 +1,4 @@
-name: Build Aspire Solution Architect
+name: Build Aspire Capability Architect
 
 on:
   workflow_call:

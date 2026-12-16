@@ -26,7 +26,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Amiasea.Aspire.Workflow" Version='1.0.8' />
+    <PackageReference Include="Amiasea.Aspire.Workflow" Version='1.0.9' />
   </ItemGroup>
 
 </Project>

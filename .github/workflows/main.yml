@@ -1,4 +1,4 @@
-name: Aspire Solution Architect CI/CD
+name: Aspire Capability Architect CI/CD
 
 on:
   pull_request:
@@ -15,7 +15,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: aspire-solution-architect-${{ github.ref }}
+  group: aspire-capability-architect-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:

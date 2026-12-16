@@ -1,4 +1,4 @@
-name: Publish Aspire Solution Architect NuGet Package
+name: Publish Aspire Capability Architect NuGet Packages
 
 on:
   workflow_call:
